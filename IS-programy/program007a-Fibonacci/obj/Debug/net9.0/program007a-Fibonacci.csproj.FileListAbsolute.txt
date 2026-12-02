@@ -1,0 +1,15 @@
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\bin\Debug\net9.0\program007a-Fibonacci.exe
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\bin\Debug\net9.0\program007a-Fibonacci.deps.json
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\bin\Debug\net9.0\program007a-Fibonacci.runtimeconfig.json
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\bin\Debug\net9.0\program007a-Fibonacci.dll
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\bin\Debug\net9.0\program007a-Fibonacci.pdb
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.AssemblyInfoInputs.cache
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.AssemblyInfo.cs
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.csproj.CoreCompileInputs.cache
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.sourcelink.json
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.dll
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\refint\program007a-Fibonacci.dll
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.pdb
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\program007a-Fibonacci.genruntimeconfig.cache
+C:\Users\Uzivatel\Documents\aaa\004\github-fd-is-2026-sk1\github-fd-is-2026-sk1\IS-programy\program007a-Fibonacci\obj\Debug\net9.0\ref\program007a-Fibonacci.dll

@@ -2,7 +2,7 @@
 Random random = new Random();
 
 // Vygenerování náhodného čísla od 1 do 100
-int hledaneCislo = random.Next(1, 101);
+int hledaneCislo = random.Next(1, 100);
 
 int tip = 0;
 int pocetPokusu = 0;
